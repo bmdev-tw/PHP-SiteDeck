@@ -1,21 +1,26 @@
-# PHP-SiteDeck 1.0.0｜智慧一鍵部署，多站管理
+# PHP-SiteDeck · Windows 多版本 PHP 共存與多站管理
 
 [English](README.md) · **繁體中文** · [简体中文](README.zh-CN.md)
 
-[![Release](https://img.shields.io/github/v/release/bmdev-tw/PHP-SiteDeck)](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest) [![Downloads](https://img.shields.io/github/downloads/bmdev-tw/PHP-SiteDeck/total)](https://github.com/bmdev-tw/PHP-SiteDeck/releases)
+![PHP-SiteDeck · Windows 多版本 PHP 共存與多站管理](banner.zh-TW.png)
 
-PHP-SiteDeck 是 BMDEV 開發的 Windows 免安裝架站控制面板，支援多站管理與多版本 PHP 共存。個人與商用皆免費。
+在同一台 Windows 電腦上讓新舊 PHP 網站各用自己的版本，還能接入已啟動的 Node.js 或 Python HTTP 服務。免安裝，個人與商用免費。
 
-[下載 Windows 版](https://github.com/bmdev-tw/PHP-SiteDeck/releases/tag/v1.0.0) · [官網與操作影片](https://php-sitedeck.up9r.com/)
+**[↓ 下載 Windows x64](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest/download/PHP-SiteDeck-x64.zip)** · [x86 / XP / SHA-256](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest) · [1.0.0 · 版本紀錄](CHANGELOG.md#zh-tw) · [官網與影片](https://php-sitedeck.up9r.com/?lang=zh-TW)
 
-<p align='center'><img src='zh-tw.png' width='540' alt='PHP-SiteDeck 控制面板同時管理兩個 PHP 版本和兩個 HTTP 服務'></p> 
+完整解壓縮，開啟「智慧架站」，選擇可信的網站資料夾或 ZIP，確認 PHP 版本後在本機預覽。已有執行中的網站？用「探索網站」確認連接埠再接入。
 
-用 AI 做好網站，卻不知道怎麼架設？  
-網站太多、PHP 版本不同，管理起來很麻煩？  
+![探索 Windows 本機執行中的網站](zh-TW.gif)
 
-一個控制面板，輕鬆管理你的所有網站！  
+☆ 網站順利跑起來了嗎？點右上角 Star 收藏，換機時更容易找回來。
 
-🔥 完全免費・可商業使用・不限站台數  
+## 我該選哪種架站方式？
+
+手邊有什麼 | 選擇 | 先確認
+---|---|---
+PHP 資料夾或 ZIP | 智慧架站 | 首頁與 PHP 擴充套件
+執行中的 HTTP 服務 | 探索網站 | 連接埠與啟動命令
+多站共用 80 埠 | 共用入口 | 網域及連接埠占用
 
 ## 產品特色
 

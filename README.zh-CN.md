@@ -1,18 +1,26 @@
-# PHP-SiteDeck 1.0.0 · Windows 智能建站与多站点管理
+# PHP-SiteDeck · Windows 多版本 PHP 共存与多站点管理
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · **简体中文**
 
-PHP-SiteDeck 是 BMDEV 开发的 Windows 免安装网站管理工具。每个网站可以使用不同的 PHP 版本，也能接入已在本机运行的 Node.js 或 Python HTTP 服务。个人和商业用途均免费，无需激活码，不限站点数量。
+![PHP-SiteDeck · Windows 多版本 PHP 共存与多站点管理](banner.zh-CN.png)
 
-[下载 Windows 版](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest) · [官网和操作视频](https://php-sitedeck.up9r.com/?lang=zh-CN)
+在同一台 Windows 电脑上让新旧 PHP 网站分别使用各自的版本，还能接入已启动的 Node.js 或 Python HTTP 服务。免安装，个人和商用免费。
 
-![两个 PHP 网站和两个本机 HTTP 服务的运行状态](https://php-sitedeck.up9r.com/assets/images/desktop-dark.zh-CN.png)
+**[↓ 下载 Windows x64](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest/download/PHP-SiteDeck-x64.zip)** · [x86 / XP / SHA-256](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest) · [1.0.0 · 版本记录](CHANGELOG.md#zh-cn) · [官网与视频](https://php-sitedeck.up9r.com/?lang=zh-CN)
 
-## 第一次使用
+完整解压后打开「智能建站」，选择可信的网站文件夹或 ZIP，核对 PHP 版本后在本机预览。已有运行中的网站？用本机探索确认端口再接入。
 
-1. 64 位 Windows 通常选 x64，32 位选 x86。XP 使用单独的 x86-XP 兼容包。下载对应 ZIP 后完整解压。
-2. 打开智能建站，选择可信的网站文件夹、ZIP，或查找本机正在运行的 HTTP 服务。
-3. 核对网站目录和 PHP 版本，先在本机预览。需要对外提供服务时再配置域名、HTTPS 和访问权限。
+![探索 Windows 本机运行中的网站](zh-CN.gif)
+
+☆ 网站顺利跑起来了吗？点击右上角 Star 收藏，换电脑时更容易找回来。
+
+## 我该选哪种建站方式？
+
+手头有什么 | 选择 | 先确认
+---|---|---
+PHP 文件夹或 ZIP | 智能建站 | 首页和 PHP 扩展
+运行中的 HTTP 服务 | 探索网站 | 端口和启动命令
+多个网站共用 80 端口 | 共享入口 | 域名和端口占用
 
 ## 主要功能
 

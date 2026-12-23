@@ -1,20 +1,26 @@
-# PHP-SiteDeck 1.0.0 | One-Click Setup. Multi-Site Control.
+# PHP-SiteDeck · Run multiple PHP versions on Windows
 
 **English** · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md)
 
-[![Release](https://img.shields.io/github/v/release/bmdev-tw/PHP-SiteDeck)](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest) [![Downloads](https://img.shields.io/github/downloads/bmdev-tw/PHP-SiteDeck/total)](https://github.com/bmdev-tw/PHP-SiteDeck/releases)
+![PHP-SiteDeck · Run multiple PHP versions on Windows](banner.png)
 
-PHP-SiteDeck is a portable Windows control panel by BMDEV for deploying and managing multiple websites. Free for personal and commercial use.
+Run an older PHP site, a new PHP project and a local Node.js or Python HTTP service side by side. Choose PHP per site in one portable Windows control panel. Free for personal and commercial use.
 
-[Download for Windows](https://github.com/bmdev-tw/PHP-SiteDeck/releases/tag/v1.0.0) · [Official website & demos](https://php-sitedeck.up9r.com/)
+**[↓ Download Windows x64](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest/download/PHP-SiteDeck-x64.zip)** · [x86 / XP / SHA-256](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest) · [1.0.0 · Release notes](CHANGELOG.md#en) · [Website & demos](https://php-sitedeck.up9r.com/?lang=en)
 
-<p align='center'><img src='en-us.png' width='540' alt='PHP-SiteDeck for Windows managing four websites with two PHP versions and two HTTP services'></p> 
+Extract the entire ZIP. Open Guided Setup, select a trusted website folder or ZIP, then check the PHP version and preview locally. For an app already running on localhost, use local discovery and confirm its port.
 
-Run multiple websites on Windows from one control panel. Free for personal and commercial use, with no installation, activation key, or site limit.  
+![Discover running local websites on Windows](en.gif)
 
-Built a website with AI and wondering how to run it? Need two different PHP versions for two different clients?  
+☆ Did this help you get your site running? Star this repository to find it again.
 
-I built PHP-SiteDeck to help you get your first site running and keep the next ten organized.  
+## Which setup fits my project?
+
+What you have | Choose | Check first
+---|---|---
+PHP folder or ZIP | Guided setup | Entry file and PHP extensions
+Running HTTP app | Local discovery | Port and startup command
+Multiple sites on port 80 | Shared gateway | Hostnames and port availability
 
 ## Key Features
 
