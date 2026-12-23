@@ -1,12 +1,21 @@
-# PHP-SiteDeck · Windows 多版本 PHP 共存与多站点管理
+# PHP-SiteDeck · Windows 智能建站、AI 网站部署与 PHP 多版本共存
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · **简体中文**
 
 ![PHP-SiteDeck · Windows 多版本 PHP 共存与多站点管理](banner.zh-CN.png)
 
-在同一台 Windows 电脑上让新旧 PHP 网站分别使用各自的版本，还能接入已启动的 Node.js 或 Python HTTP 服务。免安装，个人和商用免费。
+AI 写好了网站，手里只有 ZIP 或 `localhost:3000`？先在 Windows 预览 PHP 网站，让 PHP 8.4 和 8.5 分站运行，或接入已启动的 Node.js、Python HTTP 服务。免安装，个人和商用免费。
 
 **[↓ 下载 Windows x64](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest/download/PHP-SiteDeck-x64.zip)** · [x86 / XP / SHA-256](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest) · [1.0.0 · 版本记录](CHANGELOG.md#zh-cn) · [官网与视频](https://php-sitedeck.up9r.com/?lang=zh-CN)
+
+### 从你手里的项目开始
+
+- [从文件夹或 ZIP 打开 AI 生成的 PHP 网站](https://php-sitedeck.up9r.com/pages/ai-website.php?lang=zh-CN)
+- [在 Windows 同时运行两个 PHP 版本](https://php-sitedeck.up9r.com/pages/multi-php.php?lang=zh-CN)
+- [找回正在运行的 localhost 网站](https://php-sitedeck.up9r.com/pages/discover.php?lang=zh-CN)
+- [用共享入口管理多个域名](https://php-sitedeck.up9r.com/pages/shared-gateway.php?lang=zh-CN)
+
+本地预览仅供自己测试。正式上线前，请另外确认外部连接、DNS 和 HTTPS。
 
 完整解压后打开「智能建站」，选择可信的网站文件夹或 ZIP，核对 PHP 版本后在本机预览。已有运行中的网站？用本机探索确认端口再接入。
 
