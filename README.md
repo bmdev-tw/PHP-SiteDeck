@@ -1,12 +1,21 @@
-# PHP-SiteDeck · Run multiple PHP versions on Windows
+# PHP-SiteDeck · Run AI-built websites and multiple PHP versions on Windows
 
 **English** · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md)
 
 ![PHP-SiteDeck · Run multiple PHP versions on Windows](banner.png)
 
-Run an older PHP site, a new PHP project and a local Node.js or Python HTTP service side by side. Choose PHP per site in one portable Windows control panel. Free for personal and commercial use.
+Have a ZIP from an AI coding tool or a URL like `localhost:3000`? Preview a PHP project locally, run PHP 8.4 and 8.5 side by side, or connect a running Node.js or Python HTTP app. Portable and free for personal and commercial use.
 
 **[↓ Download Windows x64](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest/download/PHP-SiteDeck-x64.zip)** · [x86 / XP / SHA-256](https://github.com/bmdev-tw/PHP-SiteDeck/releases/latest) · [1.0.0 · Release notes](CHANGELOG.md#en) · [Website & demos](https://php-sitedeck.up9r.com/?lang=en)
+
+### Start with what you have
+
+- [Deploy a PHP project from a folder or ZIP](https://php-sitedeck.up9r.com/pages/ai-website.php?lang=en)
+- [Run two PHP versions on Windows](https://php-sitedeck.up9r.com/pages/multi-php.php?lang=en)
+- [Find a running localhost app](https://php-sitedeck.up9r.com/pages/discover.php?lang=en)
+- [Route multiple domains through one gateway](https://php-sitedeck.up9r.com/pages/shared-gateway.php?lang=en)
+
+A local preview stays on your PC. Public access requires a reachable endpoint, DNS and HTTPS.
 
 Extract the entire ZIP. Open Guided Setup, select a trusted website folder or ZIP, then check the PHP version and preview locally. For an app already running on localhost, use local discovery and confirm its port.
 
